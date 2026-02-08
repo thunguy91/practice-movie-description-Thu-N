@@ -9,5 +9,5 @@ public class MovieDescriptionApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(MovieDescriptionApplication.class, args);
 	}
-    
+
 }
